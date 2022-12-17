@@ -1,0 +1,90 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.28803.452
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindWallServer", "WindWallServer\WindWallServer.csproj", "{1F35CAEB-7C29-498C-A47A-A31981AE4FD4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WWCoreLib", "WWCoreLib\WWCoreLib.csproj", "{C9042F71-2C55-47A9-BB3D-258F858E34DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WWServiceLib", "WWServiceLib\WWServiceLib.csproj", "{E92E1DEF-CC23-4051-BFB6-DB48A4F4F31C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WWServerConfigurator", "WWServerConfigurator\WWServerConfigurator.csproj", "{39920708-FB9B-459D-8AC5-16DA45874EC4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindWallServerApp", "WindWallServerApp\WindWallServerApp.csproj", "{E0AE972E-AE75-4008-B162-98E74DF2DAA3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WWInstaller", "WWInstaller\WWInstaller.csproj", "{9F65C2DF-710E-4B68-95B6-B2DD9F3F6858}"
+	ProjectSection(ProjectDependencies) = postProject
+		{39920708-FB9B-459D-8AC5-16DA45874EC4} = {39920708-FB9B-459D-8AC5-16DA45874EC4}
+		{1F35CAEB-7C29-498C-A47A-A31981AE4FD4} = {1F35CAEB-7C29-498C-A47A-A31981AE4FD4}
+		{E92E1DEF-CC23-4051-BFB6-DB48A4F4F31C} = {E92E1DEF-CC23-4051-BFB6-DB48A4F4F31C}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InstaLib", "InstaLib\InstaLib.csproj", "{B9C92C9C-7F95-4679-8B81-AA20567EB762}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WWVizirLib", "WWVizirLib\WWVizirLib.csproj", "{549964A4-A68E-412F-B87D-8607E27547E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WindWallTesting", "WindWallTesting\WindWallTesting.csproj", "{AD77ECF6-4C69-49B0-84BF-0DB7278C791A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F35CAEB-7C29-498C-A47A-A31981AE4FD4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F35CAEB-7C29-498C-A47A-A31981AE4FD4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F35CAEB-7C29-498C-A47A-A31981AE4FD4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F35CAEB-7C29-498C-A47A-A31981AE4FD4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C9042F71-2C55-47A9-BB3D-258F858E34DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9042F71-2C55-47A9-BB3D-258F858E34DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9042F71-2C55-47A9-BB3D-258F858E34DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9042F71-2C55-47A9-BB3D-258F858E34DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E92E1DEF-CC23-4051-BFB6-DB48A4F4F31C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E92E1DEF-CC23-4051-BFB6-DB48A4F4F31C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E92E1DEF-CC23-4051-BFB6-DB48A4F4F31C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E92E1DEF-CC23-4051-BFB6-DB48A4F4F31C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39920708-FB9B-459D-8AC5-16DA45874EC4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39920708-FB9B-459D-8AC5-16DA45874EC4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39920708-FB9B-459D-8AC5-16DA45874EC4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39920708-FB9B-459D-8AC5-16DA45874EC4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E0AE972E-AE75-4008-B162-98E74DF2DAA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E0AE972E-AE75-4008-B162-98E74DF2DAA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E0AE972E-AE75-4008-B162-98E74DF2DAA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E0AE972E-AE75-4008-B162-98E74DF2DAA3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F65C2DF-710E-4B68-95B6-B2DD9F3F6858}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F65C2DF-710E-4B68-95B6-B2DD9F3F6858}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F65C2DF-710E-4B68-95B6-B2DD9F3F6858}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F65C2DF-710E-4B68-95B6-B2DD9F3F6858}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B9C92C9C-7F95-4679-8B81-AA20567EB762}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9C92C9C-7F95-4679-8B81-AA20567EB762}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9C92C9C-7F95-4679-8B81-AA20567EB762}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9C92C9C-7F95-4679-8B81-AA20567EB762}.Release|Any CPU.Build.0 = Release|Any CPU
+		{549964A4-A68E-412F-B87D-8607E27547E8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{549964A4-A68E-412F-B87D-8607E27547E8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{549964A4-A68E-412F-B87D-8607E27547E8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{549964A4-A68E-412F-B87D-8607E27547E8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD77ECF6-4C69-49B0-84BF-0DB7278C791A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD77ECF6-4C69-49B0-84BF-0DB7278C791A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD77ECF6-4C69-49B0-84BF-0DB7278C791A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD77ECF6-4C69-49B0-84BF-0DB7278C791A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AA36B28B-EB68-4264-804D-F98EF00F3EB9}
+	EndGlobalSection
+	GlobalSection(AutomaticVersions) = postSolution
+		UpdateAssemblyVersion = True
+		UpdateAssemblyFileVersion = True
+		UpdateAssemblyInfoVersion = True
+		ShouldCreateLogs = True
+		AssemblyVersionSettings = IncrementOnDemand.IncrementOnDemand.IncrementOnDemand.IncrementWithResetOnIncrease
+		AssemblyFileVersionSettings = IncrementOnDemand.IncrementOnDemand.IncrementOnDemand.IncrementWithResetOnIncrease
+		AssemblyInfoVersionSettings = IncrementOnDemand.IncrementOnDemand.IncrementOnDemand.IncrementWithResetOnIncrease
+		UpdatePackageVersion = False
+		AssemblyInfoVersionType = SettingsVersion
+		InheritWinAppVersionFrom = None
+	EndGlobalSection
+EndGlobal
